@@ -1,0 +1,31 @@
+{
+  "name": "jsonfirst-mistral",
+  "version": "1.0.0",
+  "description": "JSONFIRST intent layer for Mistral — structured JSON intent governance for Mistral AI agent pipelines",
+  "main": "index.js",
+  "keywords": [
+    "mistral",
+    "mistral-ai",
+    "mistral-json",
+    "structured-output",
+    "json-intent",
+    "llm",
+    "ai-agents",
+    "jsonfirst",
+    "jdon",
+    "agent-framework",
+    "ai-automation",
+    "open-source-llm"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "JSONFIRST",
+    "email": "support@jsonfirst.com",
+    "url": "https://jsonfirst.com"
+  },
+  "homepage": "https://jsonfirst.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsonfirst/jsonfirst-mistral"
+  }
+}
